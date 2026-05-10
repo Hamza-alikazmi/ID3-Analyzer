@@ -1,0 +1,11 @@
+altgraph
+customtkinter
+darkdetect
+numpy
+packaging
+pandas
+pyinstaller
+pyinstaller-hooks-contrib
+python-dateutil
+setuptools
+six

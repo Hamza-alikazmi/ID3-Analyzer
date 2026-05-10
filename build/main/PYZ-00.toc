@@ -1,0 +1,2368 @@
+('/home/darkmatter/Project/InfoGain calculator/build/main/PYZ-00.pyz',
+ [('__future__', '/usr/lib/python3.12/__future__.py', 'PYMODULE'),
+  ('_aix_support', '/usr/lib/python3.12/_aix_support.py', 'PYMODULE'),
+  ('_compat_pickle', '/usr/lib/python3.12/_compat_pickle.py', 'PYMODULE'),
+  ('_compression', '/usr/lib/python3.12/_compression.py', 'PYMODULE'),
+  ('_py_abc', '/usr/lib/python3.12/_py_abc.py', 'PYMODULE'),
+  ('_pydatetime', '/usr/lib/python3.12/_pydatetime.py', 'PYMODULE'),
+  ('_pydecimal', '/usr/lib/python3.12/_pydecimal.py', 'PYMODULE'),
+  ('_strptime', '/usr/lib/python3.12/_strptime.py', 'PYMODULE'),
+  ('_sysconfigdata__x86_64-linux-gnu',
+   '/usr/lib/python3.12/_sysconfigdata__x86_64-linux-gnu.py',
+   'PYMODULE'),
+  ('_threading_local', '/usr/lib/python3.12/_threading_local.py', 'PYMODULE'),
+  ('argparse', '/usr/lib/python3.12/argparse.py', 'PYMODULE'),
+  ('ast', '/usr/lib/python3.12/ast.py', 'PYMODULE'),
+  ('asyncio', '/usr/lib/python3.12/asyncio/__init__.py', 'PYMODULE'),
+  ('asyncio.base_events',
+   '/usr/lib/python3.12/asyncio/base_events.py',
+   'PYMODULE'),
+  ('asyncio.base_futures',
+   '/usr/lib/python3.12/asyncio/base_futures.py',
+   'PYMODULE'),
+  ('asyncio.base_subprocess',
+   '/usr/lib/python3.12/asyncio/base_subprocess.py',
+   'PYMODULE'),
+  ('asyncio.base_tasks',
+   '/usr/lib/python3.12/asyncio/base_tasks.py',
+   'PYMODULE'),
+  ('asyncio.constants', '/usr/lib/python3.12/asyncio/constants.py', 'PYMODULE'),
+  ('asyncio.coroutines',
+   '/usr/lib/python3.12/asyncio/coroutines.py',
+   'PYMODULE'),
+  ('asyncio.events', '/usr/lib/python3.12/asyncio/events.py', 'PYMODULE'),
+  ('asyncio.exceptions',
+   '/usr/lib/python3.12/asyncio/exceptions.py',
+   'PYMODULE'),
+  ('asyncio.format_helpers',
+   '/usr/lib/python3.12/asyncio/format_helpers.py',
+   'PYMODULE'),
+  ('asyncio.futures', '/usr/lib/python3.12/asyncio/futures.py', 'PYMODULE'),
+  ('asyncio.locks', '/usr/lib/python3.12/asyncio/locks.py', 'PYMODULE'),
+  ('asyncio.log', '/usr/lib/python3.12/asyncio/log.py', 'PYMODULE'),
+  ('asyncio.mixins', '/usr/lib/python3.12/asyncio/mixins.py', 'PYMODULE'),
+  ('asyncio.proactor_events',
+   '/usr/lib/python3.12/asyncio/proactor_events.py',
+   'PYMODULE'),
+  ('asyncio.protocols', '/usr/lib/python3.12/asyncio/protocols.py', 'PYMODULE'),
+  ('asyncio.queues', '/usr/lib/python3.12/asyncio/queues.py', 'PYMODULE'),
+  ('asyncio.runners', '/usr/lib/python3.12/asyncio/runners.py', 'PYMODULE'),
+  ('asyncio.selector_events',
+   '/usr/lib/python3.12/asyncio/selector_events.py',
+   'PYMODULE'),
+  ('asyncio.sslproto', '/usr/lib/python3.12/asyncio/sslproto.py', 'PYMODULE'),
+  ('asyncio.staggered', '/usr/lib/python3.12/asyncio/staggered.py', 'PYMODULE'),
+  ('asyncio.streams', '/usr/lib/python3.12/asyncio/streams.py', 'PYMODULE'),
+  ('asyncio.subprocess',
+   '/usr/lib/python3.12/asyncio/subprocess.py',
+   'PYMODULE'),
+  ('asyncio.taskgroups',
+   '/usr/lib/python3.12/asyncio/taskgroups.py',
+   'PYMODULE'),
+  ('asyncio.tasks', '/usr/lib/python3.12/asyncio/tasks.py', 'PYMODULE'),
+  ('asyncio.threads', '/usr/lib/python3.12/asyncio/threads.py', 'PYMODULE'),
+  ('asyncio.timeouts', '/usr/lib/python3.12/asyncio/timeouts.py', 'PYMODULE'),
+  ('asyncio.transports',
+   '/usr/lib/python3.12/asyncio/transports.py',
+   'PYMODULE'),
+  ('asyncio.trsock', '/usr/lib/python3.12/asyncio/trsock.py', 'PYMODULE'),
+  ('asyncio.unix_events',
+   '/usr/lib/python3.12/asyncio/unix_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_events',
+   '/usr/lib/python3.12/asyncio/windows_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_utils',
+   '/usr/lib/python3.12/asyncio/windows_utils.py',
+   'PYMODULE'),
+  ('base64', '/usr/lib/python3.12/base64.py', 'PYMODULE'),
+  ('bdb', '/usr/lib/python3.12/bdb.py', 'PYMODULE'),
+  ('bisect', '/usr/lib/python3.12/bisect.py', 'PYMODULE'),
+  ('bz2', '/usr/lib/python3.12/bz2.py', 'PYMODULE'),
+  ('calendar', '/usr/lib/python3.12/calendar.py', 'PYMODULE'),
+  ('cmd', '/usr/lib/python3.12/cmd.py', 'PYMODULE'),
+  ('code', '/usr/lib/python3.12/code.py', 'PYMODULE'),
+  ('codeop', '/usr/lib/python3.12/codeop.py', 'PYMODULE'),
+  ('concurrent', '/usr/lib/python3.12/concurrent/__init__.py', 'PYMODULE'),
+  ('concurrent.futures',
+   '/usr/lib/python3.12/concurrent/futures/__init__.py',
+   'PYMODULE'),
+  ('concurrent.futures._base',
+   '/usr/lib/python3.12/concurrent/futures/_base.py',
+   'PYMODULE'),
+  ('concurrent.futures.process',
+   '/usr/lib/python3.12/concurrent/futures/process.py',
+   'PYMODULE'),
+  ('concurrent.futures.thread',
+   '/usr/lib/python3.12/concurrent/futures/thread.py',
+   'PYMODULE'),
+  ('contextlib', '/usr/lib/python3.12/contextlib.py', 'PYMODULE'),
+  ('contextvars', '/usr/lib/python3.12/contextvars.py', 'PYMODULE'),
+  ('copy', '/usr/lib/python3.12/copy.py', 'PYMODULE'),
+  ('csv', '/usr/lib/python3.12/csv.py', 'PYMODULE'),
+  ('ctypes', '/usr/lib/python3.12/ctypes/__init__.py', 'PYMODULE'),
+  ('ctypes._aix', '/usr/lib/python3.12/ctypes/_aix.py', 'PYMODULE'),
+  ('ctypes._endian', '/usr/lib/python3.12/ctypes/_endian.py', 'PYMODULE'),
+  ('ctypes.util', '/usr/lib/python3.12/ctypes/util.py', 'PYMODULE'),
+  ('ctypes.wintypes', '/usr/lib/python3.12/ctypes/wintypes.py', 'PYMODULE'),
+  ('customtkinter',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.ctk_input_dialog',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/ctk_input_dialog.py',
+   'PYMODULE'),
+  ('customtkinter.windows.ctk_tk',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/ctk_tk.py',
+   'PYMODULE'),
+  ('customtkinter.windows.ctk_toplevel',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/ctk_toplevel.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.appearance_mode',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/appearance_mode/__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.appearance_mode.appearance_mode_base_class',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/appearance_mode/appearance_mode_base_class.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.appearance_mode.appearance_mode_tracker',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/appearance_mode/appearance_mode_tracker.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.core_rendering',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/core_rendering/__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.core_rendering.ctk_canvas',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/core_rendering/ctk_canvas.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.core_rendering.draw_engine',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/core_rendering/draw_engine.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.core_widget_classes',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/core_widget_classes/__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.core_widget_classes.ctk_base_class',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/core_widget_classes/ctk_base_class.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.core_widget_classes.dropdown_menu',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/core_widget_classes/dropdown_menu.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_button',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_button.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_checkbox',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_checkbox.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_combobox',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_combobox.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_entry',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_entry.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_frame',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_frame.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_label',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_label.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_optionmenu',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_optionmenu.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_progressbar',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_progressbar.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_radiobutton',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_radiobutton.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_scrollable_frame',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_scrollable_frame.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_scrollbar',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_scrollbar.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_segmented_button',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_segmented_button.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_slider',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_slider.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_switch',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_switch.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_tabview',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_tabview.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.ctk_textbox',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/ctk_textbox.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.font',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/font/__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.font.ctk_font',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/font/ctk_font.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.font.font_manager',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/font/font_manager.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.image',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/image/__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.image.ctk_image',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/image/ctk_image.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.scaling',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/scaling/__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.scaling.scaling_base_class',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/scaling/scaling_base_class.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.scaling.scaling_tracker',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/scaling/scaling_tracker.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.theme',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/theme/__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.theme.theme_manager',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/theme/theme_manager.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.utility',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/utility/__init__.py',
+   'PYMODULE'),
+  ('customtkinter.windows.widgets.utility.utility_functions',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/customtkinter/windows/widgets/utility/utility_functions.py',
+   'PYMODULE'),
+  ('darkdetect',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/darkdetect/__init__.py',
+   'PYMODULE'),
+  ('darkdetect._dummy',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/darkdetect/_dummy.py',
+   'PYMODULE'),
+  ('darkdetect._linux_detect',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/darkdetect/_linux_detect.py',
+   'PYMODULE'),
+  ('darkdetect._mac_detect',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/darkdetect/_mac_detect.py',
+   'PYMODULE'),
+  ('darkdetect._windows_detect',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/darkdetect/_windows_detect.py',
+   'PYMODULE'),
+  ('dataclasses', '/usr/lib/python3.12/dataclasses.py', 'PYMODULE'),
+  ('datetime', '/usr/lib/python3.12/datetime.py', 'PYMODULE'),
+  ('dateutil',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/dateutil/__init__.py',
+   'PYMODULE'),
+  ('dateutil._common',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/dateutil/_common.py',
+   'PYMODULE'),
+  ('dateutil._version',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/dateutil/_version.py',
+   'PYMODULE'),
+  ('dateutil.easter',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/dateutil/easter.py',
+   'PYMODULE'),
+  ('dateutil.parser',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/dateutil/parser/__init__.py',
+   'PYMODULE'),
+  ('dateutil.parser._parser',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/dateutil/parser/_parser.py',
+   'PYMODULE'),
+  ('dateutil.parser.isoparser',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/dateutil/parser/isoparser.py',
+   'PYMODULE'),
+  ('dateutil.relativedelta',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/dateutil/relativedelta.py',
+   'PYMODULE'),
+  ('dateutil.rrule',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/dateutil/rrule.py',
+   'PYMODULE'),
+  ('dateutil.tz',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/dateutil/tz/__init__.py',
+   'PYMODULE'),
+  ('dateutil.tz._common',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/dateutil/tz/_common.py',
+   'PYMODULE'),
+  ('dateutil.tz._factories',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/dateutil/tz/_factories.py',
+   'PYMODULE'),
+  ('dateutil.tz.tz',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/dateutil/tz/tz.py',
+   'PYMODULE'),
+  ('dateutil.tz.win',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/dateutil/tz/win.py',
+   'PYMODULE'),
+  ('dateutil.zoneinfo',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/dateutil/zoneinfo/__init__.py',
+   'PYMODULE'),
+  ('decimal', '/usr/lib/python3.12/decimal.py', 'PYMODULE'),
+  ('difflib', '/usr/lib/python3.12/difflib.py', 'PYMODULE'),
+  ('dis', '/usr/lib/python3.12/dis.py', 'PYMODULE'),
+  ('doctest', '/usr/lib/python3.12/doctest.py', 'PYMODULE'),
+  ('email', '/usr/lib/python3.12/email/__init__.py', 'PYMODULE'),
+  ('email._encoded_words',
+   '/usr/lib/python3.12/email/_encoded_words.py',
+   'PYMODULE'),
+  ('email._header_value_parser',
+   '/usr/lib/python3.12/email/_header_value_parser.py',
+   'PYMODULE'),
+  ('email._parseaddr', '/usr/lib/python3.12/email/_parseaddr.py', 'PYMODULE'),
+  ('email._policybase', '/usr/lib/python3.12/email/_policybase.py', 'PYMODULE'),
+  ('email.base64mime', '/usr/lib/python3.12/email/base64mime.py', 'PYMODULE'),
+  ('email.charset', '/usr/lib/python3.12/email/charset.py', 'PYMODULE'),
+  ('email.contentmanager',
+   '/usr/lib/python3.12/email/contentmanager.py',
+   'PYMODULE'),
+  ('email.encoders', '/usr/lib/python3.12/email/encoders.py', 'PYMODULE'),
+  ('email.errors', '/usr/lib/python3.12/email/errors.py', 'PYMODULE'),
+  ('email.feedparser', '/usr/lib/python3.12/email/feedparser.py', 'PYMODULE'),
+  ('email.generator', '/usr/lib/python3.12/email/generator.py', 'PYMODULE'),
+  ('email.header', '/usr/lib/python3.12/email/header.py', 'PYMODULE'),
+  ('email.headerregistry',
+   '/usr/lib/python3.12/email/headerregistry.py',
+   'PYMODULE'),
+  ('email.iterators', '/usr/lib/python3.12/email/iterators.py', 'PYMODULE'),
+  ('email.message', '/usr/lib/python3.12/email/message.py', 'PYMODULE'),
+  ('email.parser', '/usr/lib/python3.12/email/parser.py', 'PYMODULE'),
+  ('email.policy', '/usr/lib/python3.12/email/policy.py', 'PYMODULE'),
+  ('email.quoprimime', '/usr/lib/python3.12/email/quoprimime.py', 'PYMODULE'),
+  ('email.utils', '/usr/lib/python3.12/email/utils.py', 'PYMODULE'),
+  ('fileinput', '/usr/lib/python3.12/fileinput.py', 'PYMODULE'),
+  ('fnmatch', '/usr/lib/python3.12/fnmatch.py', 'PYMODULE'),
+  ('fractions', '/usr/lib/python3.12/fractions.py', 'PYMODULE'),
+  ('ftplib', '/usr/lib/python3.12/ftplib.py', 'PYMODULE'),
+  ('getopt', '/usr/lib/python3.12/getopt.py', 'PYMODULE'),
+  ('getpass', '/usr/lib/python3.12/getpass.py', 'PYMODULE'),
+  ('gettext', '/usr/lib/python3.12/gettext.py', 'PYMODULE'),
+  ('glob', '/usr/lib/python3.12/glob.py', 'PYMODULE'),
+  ('gzip', '/usr/lib/python3.12/gzip.py', 'PYMODULE'),
+  ('hashlib', '/usr/lib/python3.12/hashlib.py', 'PYMODULE'),
+  ('hmac', '/usr/lib/python3.12/hmac.py', 'PYMODULE'),
+  ('html', '/usr/lib/python3.12/html/__init__.py', 'PYMODULE'),
+  ('html.entities', '/usr/lib/python3.12/html/entities.py', 'PYMODULE'),
+  ('http', '/usr/lib/python3.12/http/__init__.py', 'PYMODULE'),
+  ('http.client', '/usr/lib/python3.12/http/client.py', 'PYMODULE'),
+  ('http.cookiejar', '/usr/lib/python3.12/http/cookiejar.py', 'PYMODULE'),
+  ('http.server', '/usr/lib/python3.12/http/server.py', 'PYMODULE'),
+  ('importlib', '/usr/lib/python3.12/importlib/__init__.py', 'PYMODULE'),
+  ('importlib._abc', '/usr/lib/python3.12/importlib/_abc.py', 'PYMODULE'),
+  ('importlib._bootstrap',
+   '/usr/lib/python3.12/importlib/_bootstrap.py',
+   'PYMODULE'),
+  ('importlib._bootstrap_external',
+   '/usr/lib/python3.12/importlib/_bootstrap_external.py',
+   'PYMODULE'),
+  ('importlib.abc', '/usr/lib/python3.12/importlib/abc.py', 'PYMODULE'),
+  ('importlib.machinery',
+   '/usr/lib/python3.12/importlib/machinery.py',
+   'PYMODULE'),
+  ('importlib.metadata',
+   '/usr/lib/python3.12/importlib/metadata/__init__.py',
+   'PYMODULE'),
+  ('importlib.metadata._adapters',
+   '/usr/lib/python3.12/importlib/metadata/_adapters.py',
+   'PYMODULE'),
+  ('importlib.metadata._collections',
+   '/usr/lib/python3.12/importlib/metadata/_collections.py',
+   'PYMODULE'),
+  ('importlib.metadata._functools',
+   '/usr/lib/python3.12/importlib/metadata/_functools.py',
+   'PYMODULE'),
+  ('importlib.metadata._itertools',
+   '/usr/lib/python3.12/importlib/metadata/_itertools.py',
+   'PYMODULE'),
+  ('importlib.metadata._meta',
+   '/usr/lib/python3.12/importlib/metadata/_meta.py',
+   'PYMODULE'),
+  ('importlib.metadata._text',
+   '/usr/lib/python3.12/importlib/metadata/_text.py',
+   'PYMODULE'),
+  ('importlib.readers', '/usr/lib/python3.12/importlib/readers.py', 'PYMODULE'),
+  ('importlib.resources',
+   '/usr/lib/python3.12/importlib/resources/__init__.py',
+   'PYMODULE'),
+  ('importlib.resources._adapters',
+   '/usr/lib/python3.12/importlib/resources/_adapters.py',
+   'PYMODULE'),
+  ('importlib.resources._common',
+   '/usr/lib/python3.12/importlib/resources/_common.py',
+   'PYMODULE'),
+  ('importlib.resources._itertools',
+   '/usr/lib/python3.12/importlib/resources/_itertools.py',
+   'PYMODULE'),
+  ('importlib.resources._legacy',
+   '/usr/lib/python3.12/importlib/resources/_legacy.py',
+   'PYMODULE'),
+  ('importlib.resources.abc',
+   '/usr/lib/python3.12/importlib/resources/abc.py',
+   'PYMODULE'),
+  ('importlib.resources.readers',
+   '/usr/lib/python3.12/importlib/resources/readers.py',
+   'PYMODULE'),
+  ('importlib.util', '/usr/lib/python3.12/importlib/util.py', 'PYMODULE'),
+  ('inspect', '/usr/lib/python3.12/inspect.py', 'PYMODULE'),
+  ('ipaddress', '/usr/lib/python3.12/ipaddress.py', 'PYMODULE'),
+  ('json', '/usr/lib/python3.12/json/__init__.py', 'PYMODULE'),
+  ('json.decoder', '/usr/lib/python3.12/json/decoder.py', 'PYMODULE'),
+  ('json.encoder', '/usr/lib/python3.12/json/encoder.py', 'PYMODULE'),
+  ('json.scanner', '/usr/lib/python3.12/json/scanner.py', 'PYMODULE'),
+  ('logging', '/usr/lib/python3.12/logging/__init__.py', 'PYMODULE'),
+  ('lzma', '/usr/lib/python3.12/lzma.py', 'PYMODULE'),
+  ('mimetypes', '/usr/lib/python3.12/mimetypes.py', 'PYMODULE'),
+  ('multiprocessing',
+   '/usr/lib/python3.12/multiprocessing/__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.connection',
+   '/usr/lib/python3.12/multiprocessing/connection.py',
+   'PYMODULE'),
+  ('multiprocessing.context',
+   '/usr/lib/python3.12/multiprocessing/context.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy',
+   '/usr/lib/python3.12/multiprocessing/dummy/__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy.connection',
+   '/usr/lib/python3.12/multiprocessing/dummy/connection.py',
+   'PYMODULE'),
+  ('multiprocessing.forkserver',
+   '/usr/lib/python3.12/multiprocessing/forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.heap',
+   '/usr/lib/python3.12/multiprocessing/heap.py',
+   'PYMODULE'),
+  ('multiprocessing.managers',
+   '/usr/lib/python3.12/multiprocessing/managers.py',
+   'PYMODULE'),
+  ('multiprocessing.pool',
+   '/usr/lib/python3.12/multiprocessing/pool.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_fork',
+   '/usr/lib/python3.12/multiprocessing/popen_fork.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_forkserver',
+   '/usr/lib/python3.12/multiprocessing/popen_forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_posix',
+   '/usr/lib/python3.12/multiprocessing/popen_spawn_posix.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_win32',
+   '/usr/lib/python3.12/multiprocessing/popen_spawn_win32.py',
+   'PYMODULE'),
+  ('multiprocessing.process',
+   '/usr/lib/python3.12/multiprocessing/process.py',
+   'PYMODULE'),
+  ('multiprocessing.queues',
+   '/usr/lib/python3.12/multiprocessing/queues.py',
+   'PYMODULE'),
+  ('multiprocessing.reduction',
+   '/usr/lib/python3.12/multiprocessing/reduction.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_sharer',
+   '/usr/lib/python3.12/multiprocessing/resource_sharer.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_tracker',
+   '/usr/lib/python3.12/multiprocessing/resource_tracker.py',
+   'PYMODULE'),
+  ('multiprocessing.shared_memory',
+   '/usr/lib/python3.12/multiprocessing/shared_memory.py',
+   'PYMODULE'),
+  ('multiprocessing.sharedctypes',
+   '/usr/lib/python3.12/multiprocessing/sharedctypes.py',
+   'PYMODULE'),
+  ('multiprocessing.spawn',
+   '/usr/lib/python3.12/multiprocessing/spawn.py',
+   'PYMODULE'),
+  ('multiprocessing.synchronize',
+   '/usr/lib/python3.12/multiprocessing/synchronize.py',
+   'PYMODULE'),
+  ('multiprocessing.util',
+   '/usr/lib/python3.12/multiprocessing/util.py',
+   'PYMODULE'),
+  ('netrc', '/usr/lib/python3.12/netrc.py', 'PYMODULE'),
+  ('nturl2path', '/usr/lib/python3.12/nturl2path.py', 'PYMODULE'),
+  ('numbers', '/usr/lib/python3.12/numbers.py', 'PYMODULE'),
+  ('numpy',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/__init__.py',
+   'PYMODULE'),
+  ('numpy.__config__',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/__config__.py',
+   'PYMODULE'),
+  ('numpy._array_api_info',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_array_api_info.py',
+   'PYMODULE'),
+  ('numpy._core',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/__init__.py',
+   'PYMODULE'),
+  ('numpy._core._add_newdocs',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/_add_newdocs.py',
+   'PYMODULE'),
+  ('numpy._core._add_newdocs_scalars',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/_add_newdocs_scalars.py',
+   'PYMODULE'),
+  ('numpy._core._asarray',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/_asarray.py',
+   'PYMODULE'),
+  ('numpy._core._dtype',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/_dtype.py',
+   'PYMODULE'),
+  ('numpy._core._dtype_ctypes',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/_dtype_ctypes.py',
+   'PYMODULE'),
+  ('numpy._core._exceptions',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/_exceptions.py',
+   'PYMODULE'),
+  ('numpy._core._internal',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/_internal.py',
+   'PYMODULE'),
+  ('numpy._core._methods',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/_methods.py',
+   'PYMODULE'),
+  ('numpy._core._string_helpers',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/_string_helpers.py',
+   'PYMODULE'),
+  ('numpy._core._type_aliases',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/_type_aliases.py',
+   'PYMODULE'),
+  ('numpy._core._ufunc_config',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/_ufunc_config.py',
+   'PYMODULE'),
+  ('numpy._core.arrayprint',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/arrayprint.py',
+   'PYMODULE'),
+  ('numpy._core.defchararray',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/defchararray.py',
+   'PYMODULE'),
+  ('numpy._core.einsumfunc',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py',
+   'PYMODULE'),
+  ('numpy._core.fromnumeric',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py',
+   'PYMODULE'),
+  ('numpy._core.function_base',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/function_base.py',
+   'PYMODULE'),
+  ('numpy._core.getlimits',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/getlimits.py',
+   'PYMODULE'),
+  ('numpy._core.memmap',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/memmap.py',
+   'PYMODULE'),
+  ('numpy._core.multiarray',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/multiarray.py',
+   'PYMODULE'),
+  ('numpy._core.numeric',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/numeric.py',
+   'PYMODULE'),
+  ('numpy._core.numerictypes',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/numerictypes.py',
+   'PYMODULE'),
+  ('numpy._core.overrides',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/overrides.py',
+   'PYMODULE'),
+  ('numpy._core.printoptions',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/printoptions.py',
+   'PYMODULE'),
+  ('numpy._core.records',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/records.py',
+   'PYMODULE'),
+  ('numpy._core.shape_base',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/shape_base.py',
+   'PYMODULE'),
+  ('numpy._core.strings',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/strings.py',
+   'PYMODULE'),
+  ('numpy._core.umath',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_core/umath.py',
+   'PYMODULE'),
+  ('numpy._distributor_init',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_distributor_init.py',
+   'PYMODULE'),
+  ('numpy._expired_attrs_2_0',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_expired_attrs_2_0.py',
+   'PYMODULE'),
+  ('numpy._globals',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_globals.py',
+   'PYMODULE'),
+  ('numpy._pytesttester',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_pytesttester.py',
+   'PYMODULE'),
+  ('numpy._typing',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_typing/__init__.py',
+   'PYMODULE'),
+  ('numpy._typing._add_docstring',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_typing/_add_docstring.py',
+   'PYMODULE'),
+  ('numpy._typing._array_like',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_typing/_array_like.py',
+   'PYMODULE'),
+  ('numpy._typing._char_codes',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_typing/_char_codes.py',
+   'PYMODULE'),
+  ('numpy._typing._dtype_like',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_typing/_dtype_like.py',
+   'PYMODULE'),
+  ('numpy._typing._nbit',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_typing/_nbit.py',
+   'PYMODULE'),
+  ('numpy._typing._nbit_base',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_typing/_nbit_base.py',
+   'PYMODULE'),
+  ('numpy._typing._nested_sequence',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_typing/_nested_sequence.py',
+   'PYMODULE'),
+  ('numpy._typing._scalars',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_typing/_scalars.py',
+   'PYMODULE'),
+  ('numpy._typing._shape',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_typing/_shape.py',
+   'PYMODULE'),
+  ('numpy._typing._ufunc',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_typing/_ufunc.py',
+   'PYMODULE'),
+  ('numpy._utils',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_utils/__init__.py',
+   'PYMODULE'),
+  ('numpy._utils._convertions',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_utils/_convertions.py',
+   'PYMODULE'),
+  ('numpy._utils._inspect',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/_utils/_inspect.py',
+   'PYMODULE'),
+  ('numpy.char',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/char/__init__.py',
+   'PYMODULE'),
+  ('numpy.core',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/core/__init__.py',
+   'PYMODULE'),
+  ('numpy.core._utils',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/core/_utils.py',
+   'PYMODULE'),
+  ('numpy.ctypeslib',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/ctypeslib/__init__.py',
+   'PYMODULE'),
+  ('numpy.ctypeslib._ctypeslib',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/ctypeslib/_ctypeslib.py',
+   'PYMODULE'),
+  ('numpy.dtypes',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/dtypes.py',
+   'PYMODULE'),
+  ('numpy.exceptions',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/exceptions.py',
+   'PYMODULE'),
+  ('numpy.f2py',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/__init__.py',
+   'PYMODULE'),
+  ('numpy.f2py.__version__',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/__version__.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/_backends/__init__.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._backend',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/_backends/_backend.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._distutils',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/_backends/_distutils.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._meson',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/_backends/_meson.py',
+   'PYMODULE'),
+  ('numpy.f2py._isocbind',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/_isocbind.py',
+   'PYMODULE'),
+  ('numpy.f2py.auxfuncs',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/auxfuncs.py',
+   'PYMODULE'),
+  ('numpy.f2py.capi_maps',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/capi_maps.py',
+   'PYMODULE'),
+  ('numpy.f2py.cb_rules',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/cb_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.cfuncs',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/cfuncs.py',
+   'PYMODULE'),
+  ('numpy.f2py.common_rules',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/common_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.crackfortran',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/crackfortran.py',
+   'PYMODULE'),
+  ('numpy.f2py.diagnose',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/diagnose.py',
+   'PYMODULE'),
+  ('numpy.f2py.f2py2e',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/f2py2e.py',
+   'PYMODULE'),
+  ('numpy.f2py.f90mod_rules',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/f90mod_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.func2subr',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/func2subr.py',
+   'PYMODULE'),
+  ('numpy.f2py.rules',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.symbolic',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/symbolic.py',
+   'PYMODULE'),
+  ('numpy.f2py.use_rules',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/f2py/use_rules.py',
+   'PYMODULE'),
+  ('numpy.fft',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/fft/__init__.py',
+   'PYMODULE'),
+  ('numpy.fft._helper',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/fft/_helper.py',
+   'PYMODULE'),
+  ('numpy.fft._pocketfft',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/fft/_pocketfft.py',
+   'PYMODULE'),
+  ('numpy.lib',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/__init__.py',
+   'PYMODULE'),
+  ('numpy.lib._array_utils_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_array_utils_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arraypad_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_arraypad_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arraysetops_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_arraysetops_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arrayterator_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_arrayterator_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._datasource',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_datasource.py',
+   'PYMODULE'),
+  ('numpy.lib._format_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_format_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._function_base_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._histograms_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_histograms_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._index_tricks_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_index_tricks_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._iotools',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_iotools.py',
+   'PYMODULE'),
+  ('numpy.lib._nanfunctions_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._npyio_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._polynomial_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_polynomial_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._scimath_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_scimath_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._shape_base_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_shape_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._stride_tricks_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_stride_tricks_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._twodim_base_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_twodim_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._type_check_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_type_check_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._ufunclike_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_ufunclike_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._utils_impl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_utils_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._version',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/_version.py',
+   'PYMODULE'),
+  ('numpy.lib.array_utils',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/array_utils.py',
+   'PYMODULE'),
+  ('numpy.lib.format',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/format.py',
+   'PYMODULE'),
+  ('numpy.lib.introspect',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/introspect.py',
+   'PYMODULE'),
+  ('numpy.lib.mixins',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/mixins.py',
+   'PYMODULE'),
+  ('numpy.lib.npyio',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/npyio.py',
+   'PYMODULE'),
+  ('numpy.lib.recfunctions',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/recfunctions.py',
+   'PYMODULE'),
+  ('numpy.lib.scimath',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/scimath.py',
+   'PYMODULE'),
+  ('numpy.lib.stride_tricks',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/lib/stride_tricks.py',
+   'PYMODULE'),
+  ('numpy.linalg',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/linalg/__init__.py',
+   'PYMODULE'),
+  ('numpy.linalg._linalg',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/linalg/_linalg.py',
+   'PYMODULE'),
+  ('numpy.ma',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/ma/__init__.py',
+   'PYMODULE'),
+  ('numpy.ma.core',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/ma/core.py',
+   'PYMODULE'),
+  ('numpy.ma.extras',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/ma/extras.py',
+   'PYMODULE'),
+  ('numpy.ma.mrecords',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/ma/mrecords.py',
+   'PYMODULE'),
+  ('numpy.matlib',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/matlib.py',
+   'PYMODULE'),
+  ('numpy.matrixlib',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/matrixlib/__init__.py',
+   'PYMODULE'),
+  ('numpy.matrixlib.defmatrix',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/matrixlib/defmatrix.py',
+   'PYMODULE'),
+  ('numpy.polynomial',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/polynomial/__init__.py',
+   'PYMODULE'),
+  ('numpy.polynomial._polybase',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/polynomial/_polybase.py',
+   'PYMODULE'),
+  ('numpy.polynomial.chebyshev',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/polynomial/chebyshev.py',
+   'PYMODULE'),
+  ('numpy.polynomial.hermite',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/polynomial/hermite.py',
+   'PYMODULE'),
+  ('numpy.polynomial.hermite_e',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/polynomial/hermite_e.py',
+   'PYMODULE'),
+  ('numpy.polynomial.laguerre',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/polynomial/laguerre.py',
+   'PYMODULE'),
+  ('numpy.polynomial.legendre',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/polynomial/legendre.py',
+   'PYMODULE'),
+  ('numpy.polynomial.polynomial',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/polynomial/polynomial.py',
+   'PYMODULE'),
+  ('numpy.polynomial.polyutils',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/polynomial/polyutils.py',
+   'PYMODULE'),
+  ('numpy.random',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/random/__init__.py',
+   'PYMODULE'),
+  ('numpy.random._pickle',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/random/_pickle.py',
+   'PYMODULE'),
+  ('numpy.rec',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/rec/__init__.py',
+   'PYMODULE'),
+  ('numpy.strings',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/strings/__init__.py',
+   'PYMODULE'),
+  ('numpy.testing',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/testing/__init__.py',
+   'PYMODULE'),
+  ('numpy.testing._private',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/testing/_private/__init__.py',
+   'PYMODULE'),
+  ('numpy.testing._private.extbuild',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/testing/_private/extbuild.py',
+   'PYMODULE'),
+  ('numpy.testing._private.utils',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/testing/_private/utils.py',
+   'PYMODULE'),
+  ('numpy.testing.overrides',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/testing/overrides.py',
+   'PYMODULE'),
+  ('numpy.typing',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/typing/__init__.py',
+   'PYMODULE'),
+  ('numpy.version',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/numpy/version.py',
+   'PYMODULE'),
+  ('opcode', '/usr/lib/python3.12/opcode.py', 'PYMODULE'),
+  ('packaging',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/packaging/__init__.py',
+   'PYMODULE'),
+  ('packaging.version',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/packaging/version.py',
+   'PYMODULE'),
+  ('pandas',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/__init__.py',
+   'PYMODULE'),
+  ('pandas._config',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_config/__init__.py',
+   'PYMODULE'),
+  ('pandas._config.config',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_config/config.py',
+   'PYMODULE'),
+  ('pandas._config.dates',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_config/dates.py',
+   'PYMODULE'),
+  ('pandas._config.display',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_config/display.py',
+   'PYMODULE'),
+  ('pandas._config.localization',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_config/localization.py',
+   'PYMODULE'),
+  ('pandas._libs',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_libs/__init__.py',
+   'PYMODULE'),
+  ('pandas._libs.tslibs',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_libs/tslibs/__init__.py',
+   'PYMODULE'),
+  ('pandas._libs.window',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_libs/window/__init__.py',
+   'PYMODULE'),
+  ('pandas._testing',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_testing/__init__.py',
+   'PYMODULE'),
+  ('pandas._testing._io',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_testing/_io.py',
+   'PYMODULE'),
+  ('pandas._testing._warnings',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_testing/_warnings.py',
+   'PYMODULE'),
+  ('pandas._testing.asserters',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_testing/asserters.py',
+   'PYMODULE'),
+  ('pandas._testing.compat',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_testing/compat.py',
+   'PYMODULE'),
+  ('pandas._testing.contexts',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_testing/contexts.py',
+   'PYMODULE'),
+  ('pandas._typing',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_typing.py',
+   'PYMODULE'),
+  ('pandas._version',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_version.py',
+   'PYMODULE'),
+  ('pandas._version_meson',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/_version_meson.py',
+   'PYMODULE'),
+  ('pandas.api',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/api/__init__.py',
+   'PYMODULE'),
+  ('pandas.api.executors',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/api/executors/__init__.py',
+   'PYMODULE'),
+  ('pandas.api.extensions',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/api/extensions/__init__.py',
+   'PYMODULE'),
+  ('pandas.api.indexers',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/api/indexers/__init__.py',
+   'PYMODULE'),
+  ('pandas.api.interchange',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/api/interchange/__init__.py',
+   'PYMODULE'),
+  ('pandas.api.types',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/api/types/__init__.py',
+   'PYMODULE'),
+  ('pandas.api.typing',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/api/typing/__init__.py',
+   'PYMODULE'),
+  ('pandas.arrays',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/arrays/__init__.py',
+   'PYMODULE'),
+  ('pandas.compat',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/compat/__init__.py',
+   'PYMODULE'),
+  ('pandas.compat._constants',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/compat/_constants.py',
+   'PYMODULE'),
+  ('pandas.compat._optional',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/compat/_optional.py',
+   'PYMODULE'),
+  ('pandas.compat.numpy',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/compat/numpy/__init__.py',
+   'PYMODULE'),
+  ('pandas.compat.numpy.function',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/compat/numpy/function.py',
+   'PYMODULE'),
+  ('pandas.compat.pickle_compat',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/compat/pickle_compat.py',
+   'PYMODULE'),
+  ('pandas.compat.pyarrow',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/compat/pyarrow.py',
+   'PYMODULE'),
+  ('pandas.core',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/__init__.py',
+   'PYMODULE'),
+  ('pandas.core._numba',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/_numba/__init__.py',
+   'PYMODULE'),
+  ('pandas.core._numba.executor',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/_numba/executor.py',
+   'PYMODULE'),
+  ('pandas.core._numba.extensions',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/_numba/extensions.py',
+   'PYMODULE'),
+  ('pandas.core._numba.kernels',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/_numba/kernels/__init__.py',
+   'PYMODULE'),
+  ('pandas.core._numba.kernels.mean_',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/_numba/kernels/mean_.py',
+   'PYMODULE'),
+  ('pandas.core._numba.kernels.min_max_',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/_numba/kernels/min_max_.py',
+   'PYMODULE'),
+  ('pandas.core._numba.kernels.shared',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/_numba/kernels/shared.py',
+   'PYMODULE'),
+  ('pandas.core._numba.kernels.sum_',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/_numba/kernels/sum_.py',
+   'PYMODULE'),
+  ('pandas.core._numba.kernels.var_',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/_numba/kernels/var_.py',
+   'PYMODULE'),
+  ('pandas.core.accessor',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/accessor.py',
+   'PYMODULE'),
+  ('pandas.core.algorithms',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/algorithms.py',
+   'PYMODULE'),
+  ('pandas.core.api',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/api.py',
+   'PYMODULE'),
+  ('pandas.core.apply',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/apply.py',
+   'PYMODULE'),
+  ('pandas.core.array_algos',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/array_algos/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.array_algos.datetimelike_accumulations',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/array_algos/datetimelike_accumulations.py',
+   'PYMODULE'),
+  ('pandas.core.array_algos.masked_accumulations',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/array_algos/masked_accumulations.py',
+   'PYMODULE'),
+  ('pandas.core.array_algos.masked_reductions',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/array_algos/masked_reductions.py',
+   'PYMODULE'),
+  ('pandas.core.array_algos.putmask',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/array_algos/putmask.py',
+   'PYMODULE'),
+  ('pandas.core.array_algos.quantile',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/array_algos/quantile.py',
+   'PYMODULE'),
+  ('pandas.core.array_algos.replace',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/array_algos/replace.py',
+   'PYMODULE'),
+  ('pandas.core.array_algos.take',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/array_algos/take.py',
+   'PYMODULE'),
+  ('pandas.core.array_algos.transforms',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/array_algos/transforms.py',
+   'PYMODULE'),
+  ('pandas.core.arraylike',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arraylike.py',
+   'PYMODULE'),
+  ('pandas.core.arrays',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.arrays._arrow_string_mixins',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/_arrow_string_mixins.py',
+   'PYMODULE'),
+  ('pandas.core.arrays._mixins',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/_mixins.py',
+   'PYMODULE'),
+  ('pandas.core.arrays._ranges',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/_ranges.py',
+   'PYMODULE'),
+  ('pandas.core.arrays._utils',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/_utils.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.arrow',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.arrow._arrow_utils',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/_arrow_utils.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.arrow.accessors',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/accessors.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.arrow.array',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/array.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.arrow.extension_types',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/extension_types.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.base',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/base.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.boolean',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/boolean.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.categorical',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/categorical.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.datetimelike',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/datetimelike.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.datetimes',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/datetimes.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.floating',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/floating.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.integer',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/integer.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.interval',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/interval.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.masked',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/masked.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.numeric',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/numeric.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.numpy_',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/numpy_.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.period',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/period.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.sparse',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/sparse/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.sparse.accessor',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/sparse/accessor.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.sparse.array',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/sparse/array.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.sparse.scipy_sparse',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/sparse/scipy_sparse.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.string_',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/string_.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.string_arrow',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/string_arrow.py',
+   'PYMODULE'),
+  ('pandas.core.arrays.timedeltas',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/arrays/timedeltas.py',
+   'PYMODULE'),
+  ('pandas.core.base',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/base.py',
+   'PYMODULE'),
+  ('pandas.core.col',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/col.py',
+   'PYMODULE'),
+  ('pandas.core.common',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/common.py',
+   'PYMODULE'),
+  ('pandas.core.computation',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/computation/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.computation.align',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/computation/align.py',
+   'PYMODULE'),
+  ('pandas.core.computation.api',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/computation/api.py',
+   'PYMODULE'),
+  ('pandas.core.computation.check',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/computation/check.py',
+   'PYMODULE'),
+  ('pandas.core.computation.common',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/computation/common.py',
+   'PYMODULE'),
+  ('pandas.core.computation.engines',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/computation/engines.py',
+   'PYMODULE'),
+  ('pandas.core.computation.eval',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/computation/eval.py',
+   'PYMODULE'),
+  ('pandas.core.computation.expr',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/computation/expr.py',
+   'PYMODULE'),
+  ('pandas.core.computation.expressions',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/computation/expressions.py',
+   'PYMODULE'),
+  ('pandas.core.computation.ops',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/computation/ops.py',
+   'PYMODULE'),
+  ('pandas.core.computation.parsing',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/computation/parsing.py',
+   'PYMODULE'),
+  ('pandas.core.computation.pytables',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/computation/pytables.py',
+   'PYMODULE'),
+  ('pandas.core.computation.scope',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/computation/scope.py',
+   'PYMODULE'),
+  ('pandas.core.config_init',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/config_init.py',
+   'PYMODULE'),
+  ('pandas.core.construction',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/construction.py',
+   'PYMODULE'),
+  ('pandas.core.dtypes',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/dtypes/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.dtypes.api',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/dtypes/api.py',
+   'PYMODULE'),
+  ('pandas.core.dtypes.astype',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/dtypes/astype.py',
+   'PYMODULE'),
+  ('pandas.core.dtypes.base',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/dtypes/base.py',
+   'PYMODULE'),
+  ('pandas.core.dtypes.cast',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/dtypes/cast.py',
+   'PYMODULE'),
+  ('pandas.core.dtypes.common',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/dtypes/common.py',
+   'PYMODULE'),
+  ('pandas.core.dtypes.concat',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/dtypes/concat.py',
+   'PYMODULE'),
+  ('pandas.core.dtypes.dtypes',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/dtypes/dtypes.py',
+   'PYMODULE'),
+  ('pandas.core.dtypes.generic',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/dtypes/generic.py',
+   'PYMODULE'),
+  ('pandas.core.dtypes.inference',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/dtypes/inference.py',
+   'PYMODULE'),
+  ('pandas.core.dtypes.missing',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/dtypes/missing.py',
+   'PYMODULE'),
+  ('pandas.core.flags',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/flags.py',
+   'PYMODULE'),
+  ('pandas.core.frame',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/frame.py',
+   'PYMODULE'),
+  ('pandas.core.generic',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/generic.py',
+   'PYMODULE'),
+  ('pandas.core.groupby',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/groupby/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.groupby.base',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/groupby/base.py',
+   'PYMODULE'),
+  ('pandas.core.groupby.categorical',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/groupby/categorical.py',
+   'PYMODULE'),
+  ('pandas.core.groupby.generic',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/groupby/generic.py',
+   'PYMODULE'),
+  ('pandas.core.groupby.groupby',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/groupby/groupby.py',
+   'PYMODULE'),
+  ('pandas.core.groupby.grouper',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/groupby/grouper.py',
+   'PYMODULE'),
+  ('pandas.core.groupby.indexing',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/groupby/indexing.py',
+   'PYMODULE'),
+  ('pandas.core.groupby.numba_',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/groupby/numba_.py',
+   'PYMODULE'),
+  ('pandas.core.groupby.ops',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/groupby/ops.py',
+   'PYMODULE'),
+  ('pandas.core.indexers',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexers/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.indexers.objects',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexers/objects.py',
+   'PYMODULE'),
+  ('pandas.core.indexers.utils',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexers/utils.py',
+   'PYMODULE'),
+  ('pandas.core.indexes',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexes/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.indexes.accessors',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexes/accessors.py',
+   'PYMODULE'),
+  ('pandas.core.indexes.api',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexes/api.py',
+   'PYMODULE'),
+  ('pandas.core.indexes.base',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexes/base.py',
+   'PYMODULE'),
+  ('pandas.core.indexes.category',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexes/category.py',
+   'PYMODULE'),
+  ('pandas.core.indexes.datetimelike',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexes/datetimelike.py',
+   'PYMODULE'),
+  ('pandas.core.indexes.datetimes',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexes/datetimes.py',
+   'PYMODULE'),
+  ('pandas.core.indexes.extension',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexes/extension.py',
+   'PYMODULE'),
+  ('pandas.core.indexes.frozen',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexes/frozen.py',
+   'PYMODULE'),
+  ('pandas.core.indexes.interval',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexes/interval.py',
+   'PYMODULE'),
+  ('pandas.core.indexes.multi',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexes/multi.py',
+   'PYMODULE'),
+  ('pandas.core.indexes.period',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexes/period.py',
+   'PYMODULE'),
+  ('pandas.core.indexes.range',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexes/range.py',
+   'PYMODULE'),
+  ('pandas.core.indexes.timedeltas',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexes/timedeltas.py',
+   'PYMODULE'),
+  ('pandas.core.indexing',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/indexing.py',
+   'PYMODULE'),
+  ('pandas.core.interchange',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/interchange/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.interchange.buffer',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/interchange/buffer.py',
+   'PYMODULE'),
+  ('pandas.core.interchange.column',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/interchange/column.py',
+   'PYMODULE'),
+  ('pandas.core.interchange.dataframe',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/interchange/dataframe.py',
+   'PYMODULE'),
+  ('pandas.core.interchange.dataframe_protocol',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/interchange/dataframe_protocol.py',
+   'PYMODULE'),
+  ('pandas.core.interchange.from_dataframe',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/interchange/from_dataframe.py',
+   'PYMODULE'),
+  ('pandas.core.interchange.utils',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/interchange/utils.py',
+   'PYMODULE'),
+  ('pandas.core.internals',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/internals/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.internals.api',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/internals/api.py',
+   'PYMODULE'),
+  ('pandas.core.internals.blocks',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/internals/blocks.py',
+   'PYMODULE'),
+  ('pandas.core.internals.concat',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/internals/concat.py',
+   'PYMODULE'),
+  ('pandas.core.internals.construction',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/internals/construction.py',
+   'PYMODULE'),
+  ('pandas.core.internals.managers',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/internals/managers.py',
+   'PYMODULE'),
+  ('pandas.core.internals.ops',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/internals/ops.py',
+   'PYMODULE'),
+  ('pandas.core.methods',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/methods/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.methods.describe',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/methods/describe.py',
+   'PYMODULE'),
+  ('pandas.core.methods.selectn',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/methods/selectn.py',
+   'PYMODULE'),
+  ('pandas.core.methods.to_dict',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/methods/to_dict.py',
+   'PYMODULE'),
+  ('pandas.core.missing',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/missing.py',
+   'PYMODULE'),
+  ('pandas.core.nanops',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/nanops.py',
+   'PYMODULE'),
+  ('pandas.core.ops',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/ops/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.ops.array_ops',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/ops/array_ops.py',
+   'PYMODULE'),
+  ('pandas.core.ops.common',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/ops/common.py',
+   'PYMODULE'),
+  ('pandas.core.ops.dispatch',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/ops/dispatch.py',
+   'PYMODULE'),
+  ('pandas.core.ops.docstrings',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/ops/docstrings.py',
+   'PYMODULE'),
+  ('pandas.core.ops.invalid',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/ops/invalid.py',
+   'PYMODULE'),
+  ('pandas.core.ops.mask_ops',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/ops/mask_ops.py',
+   'PYMODULE'),
+  ('pandas.core.ops.missing',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/ops/missing.py',
+   'PYMODULE'),
+  ('pandas.core.resample',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/resample.py',
+   'PYMODULE'),
+  ('pandas.core.reshape',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/reshape/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.reshape.api',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/reshape/api.py',
+   'PYMODULE'),
+  ('pandas.core.reshape.concat',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/reshape/concat.py',
+   'PYMODULE'),
+  ('pandas.core.reshape.encoding',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/reshape/encoding.py',
+   'PYMODULE'),
+  ('pandas.core.reshape.melt',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/reshape/melt.py',
+   'PYMODULE'),
+  ('pandas.core.reshape.merge',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/reshape/merge.py',
+   'PYMODULE'),
+  ('pandas.core.reshape.pivot',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/reshape/pivot.py',
+   'PYMODULE'),
+  ('pandas.core.reshape.reshape',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/reshape/reshape.py',
+   'PYMODULE'),
+  ('pandas.core.reshape.tile',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/reshape/tile.py',
+   'PYMODULE'),
+  ('pandas.core.roperator',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/roperator.py',
+   'PYMODULE'),
+  ('pandas.core.sample',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/sample.py',
+   'PYMODULE'),
+  ('pandas.core.series',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/series.py',
+   'PYMODULE'),
+  ('pandas.core.shared_docs',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/shared_docs.py',
+   'PYMODULE'),
+  ('pandas.core.sorting',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/sorting.py',
+   'PYMODULE'),
+  ('pandas.core.strings',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/strings/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.strings.accessor',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/strings/accessor.py',
+   'PYMODULE'),
+  ('pandas.core.strings.object_array',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/strings/object_array.py',
+   'PYMODULE'),
+  ('pandas.core.tools',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/tools/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.tools.datetimes',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/tools/datetimes.py',
+   'PYMODULE'),
+  ('pandas.core.tools.numeric',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/tools/numeric.py',
+   'PYMODULE'),
+  ('pandas.core.tools.timedeltas',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/tools/timedeltas.py',
+   'PYMODULE'),
+  ('pandas.core.tools.times',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/tools/times.py',
+   'PYMODULE'),
+  ('pandas.core.util',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/util/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.util.hashing',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/util/hashing.py',
+   'PYMODULE'),
+  ('pandas.core.util.numba_',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/util/numba_.py',
+   'PYMODULE'),
+  ('pandas.core.window',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/window/__init__.py',
+   'PYMODULE'),
+  ('pandas.core.window.common',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/window/common.py',
+   'PYMODULE'),
+  ('pandas.core.window.ewm',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/window/ewm.py',
+   'PYMODULE'),
+  ('pandas.core.window.expanding',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/window/expanding.py',
+   'PYMODULE'),
+  ('pandas.core.window.numba_',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/window/numba_.py',
+   'PYMODULE'),
+  ('pandas.core.window.online',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/window/online.py',
+   'PYMODULE'),
+  ('pandas.core.window.rolling',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/core/window/rolling.py',
+   'PYMODULE'),
+  ('pandas.errors',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/errors/__init__.py',
+   'PYMODULE'),
+  ('pandas.errors.cow',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/errors/cow.py',
+   'PYMODULE'),
+  ('pandas.io',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/__init__.py',
+   'PYMODULE'),
+  ('pandas.io._util',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/_util.py',
+   'PYMODULE'),
+  ('pandas.io.api',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/api.py',
+   'PYMODULE'),
+  ('pandas.io.clipboard',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/clipboard/__init__.py',
+   'PYMODULE'),
+  ('pandas.io.clipboards',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/clipboards.py',
+   'PYMODULE'),
+  ('pandas.io.common',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/common.py',
+   'PYMODULE'),
+  ('pandas.io.excel',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/excel/__init__.py',
+   'PYMODULE'),
+  ('pandas.io.excel._base',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/excel/_base.py',
+   'PYMODULE'),
+  ('pandas.io.excel._calamine',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/excel/_calamine.py',
+   'PYMODULE'),
+  ('pandas.io.excel._odfreader',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/excel/_odfreader.py',
+   'PYMODULE'),
+  ('pandas.io.excel._odswriter',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/excel/_odswriter.py',
+   'PYMODULE'),
+  ('pandas.io.excel._openpyxl',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/excel/_openpyxl.py',
+   'PYMODULE'),
+  ('pandas.io.excel._pyxlsb',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/excel/_pyxlsb.py',
+   'PYMODULE'),
+  ('pandas.io.excel._util',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/excel/_util.py',
+   'PYMODULE'),
+  ('pandas.io.excel._xlrd',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/excel/_xlrd.py',
+   'PYMODULE'),
+  ('pandas.io.excel._xlsxwriter',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/excel/_xlsxwriter.py',
+   'PYMODULE'),
+  ('pandas.io.feather_format',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/feather_format.py',
+   'PYMODULE'),
+  ('pandas.io.formats',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/formats/__init__.py',
+   'PYMODULE'),
+  ('pandas.io.formats._color_data',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/formats/_color_data.py',
+   'PYMODULE'),
+  ('pandas.io.formats.console',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/formats/console.py',
+   'PYMODULE'),
+  ('pandas.io.formats.css',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/formats/css.py',
+   'PYMODULE'),
+  ('pandas.io.formats.csvs',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/formats/csvs.py',
+   'PYMODULE'),
+  ('pandas.io.formats.excel',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/formats/excel.py',
+   'PYMODULE'),
+  ('pandas.io.formats.format',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/formats/format.py',
+   'PYMODULE'),
+  ('pandas.io.formats.html',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/formats/html.py',
+   'PYMODULE'),
+  ('pandas.io.formats.info',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/formats/info.py',
+   'PYMODULE'),
+  ('pandas.io.formats.printing',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/formats/printing.py',
+   'PYMODULE'),
+  ('pandas.io.formats.string',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/formats/string.py',
+   'PYMODULE'),
+  ('pandas.io.formats.style',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/formats/style.py',
+   'PYMODULE'),
+  ('pandas.io.formats.style_render',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/formats/style_render.py',
+   'PYMODULE'),
+  ('pandas.io.formats.xml',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/formats/xml.py',
+   'PYMODULE'),
+  ('pandas.io.html',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/html.py',
+   'PYMODULE'),
+  ('pandas.io.iceberg',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/iceberg.py',
+   'PYMODULE'),
+  ('pandas.io.json',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/json/__init__.py',
+   'PYMODULE'),
+  ('pandas.io.json._json',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/json/_json.py',
+   'PYMODULE'),
+  ('pandas.io.json._normalize',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/json/_normalize.py',
+   'PYMODULE'),
+  ('pandas.io.json._table_schema',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/json/_table_schema.py',
+   'PYMODULE'),
+  ('pandas.io.orc',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/orc.py',
+   'PYMODULE'),
+  ('pandas.io.parquet',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/parquet.py',
+   'PYMODULE'),
+  ('pandas.io.parsers',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/parsers/__init__.py',
+   'PYMODULE'),
+  ('pandas.io.parsers.arrow_parser_wrapper',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/parsers/arrow_parser_wrapper.py',
+   'PYMODULE'),
+  ('pandas.io.parsers.base_parser',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/parsers/base_parser.py',
+   'PYMODULE'),
+  ('pandas.io.parsers.c_parser_wrapper',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/parsers/c_parser_wrapper.py',
+   'PYMODULE'),
+  ('pandas.io.parsers.python_parser',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/parsers/python_parser.py',
+   'PYMODULE'),
+  ('pandas.io.parsers.readers',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/parsers/readers.py',
+   'PYMODULE'),
+  ('pandas.io.pickle',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/pickle.py',
+   'PYMODULE'),
+  ('pandas.io.pytables',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/pytables.py',
+   'PYMODULE'),
+  ('pandas.io.sas',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/sas/__init__.py',
+   'PYMODULE'),
+  ('pandas.io.sas.sas7bdat',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/sas/sas7bdat.py',
+   'PYMODULE'),
+  ('pandas.io.sas.sas_constants',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/sas/sas_constants.py',
+   'PYMODULE'),
+  ('pandas.io.sas.sas_xport',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/sas/sas_xport.py',
+   'PYMODULE'),
+  ('pandas.io.sas.sasreader',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/sas/sasreader.py',
+   'PYMODULE'),
+  ('pandas.io.spss',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/spss.py',
+   'PYMODULE'),
+  ('pandas.io.sql',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/sql.py',
+   'PYMODULE'),
+  ('pandas.io.stata',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/stata.py',
+   'PYMODULE'),
+  ('pandas.io.xml',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/io/xml.py',
+   'PYMODULE'),
+  ('pandas.plotting',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/plotting/__init__.py',
+   'PYMODULE'),
+  ('pandas.plotting._core',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/plotting/_core.py',
+   'PYMODULE'),
+  ('pandas.plotting._misc',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/plotting/_misc.py',
+   'PYMODULE'),
+  ('pandas.testing',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/testing.py',
+   'PYMODULE'),
+  ('pandas.tseries',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/tseries/__init__.py',
+   'PYMODULE'),
+  ('pandas.tseries.api',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/tseries/api.py',
+   'PYMODULE'),
+  ('pandas.tseries.frequencies',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/tseries/frequencies.py',
+   'PYMODULE'),
+  ('pandas.tseries.holiday',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/tseries/holiday.py',
+   'PYMODULE'),
+  ('pandas.tseries.offsets',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/tseries/offsets.py',
+   'PYMODULE'),
+  ('pandas.util',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/util/__init__.py',
+   'PYMODULE'),
+  ('pandas.util._decorators',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/util/_decorators.py',
+   'PYMODULE'),
+  ('pandas.util._exceptions',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/util/_exceptions.py',
+   'PYMODULE'),
+  ('pandas.util._print_versions',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/util/_print_versions.py',
+   'PYMODULE'),
+  ('pandas.util._tester',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/util/_tester.py',
+   'PYMODULE'),
+  ('pandas.util._validators',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/util/_validators.py',
+   'PYMODULE'),
+  ('pandas.util.version',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/pandas/util/version/__init__.py',
+   'PYMODULE'),
+  ('pathlib', '/usr/lib/python3.12/pathlib.py', 'PYMODULE'),
+  ('pdb', '/usr/lib/python3.12/pdb.py', 'PYMODULE'),
+  ('pickle', '/usr/lib/python3.12/pickle.py', 'PYMODULE'),
+  ('pickletools', '/usr/lib/python3.12/pickletools.py', 'PYMODULE'),
+  ('pkgutil', '/usr/lib/python3.12/pkgutil.py', 'PYMODULE'),
+  ('platform', '/usr/lib/python3.12/platform.py', 'PYMODULE'),
+  ('pprint', '/usr/lib/python3.12/pprint.py', 'PYMODULE'),
+  ('py_compile', '/usr/lib/python3.12/py_compile.py', 'PYMODULE'),
+  ('pydoc', '/usr/lib/python3.12/pydoc.py', 'PYMODULE'),
+  ('pydoc_data', '/usr/lib/python3.12/pydoc_data/__init__.py', 'PYMODULE'),
+  ('pydoc_data.topics', '/usr/lib/python3.12/pydoc_data/topics.py', 'PYMODULE'),
+  ('queue', '/usr/lib/python3.12/queue.py', 'PYMODULE'),
+  ('quopri', '/usr/lib/python3.12/quopri.py', 'PYMODULE'),
+  ('random', '/usr/lib/python3.12/random.py', 'PYMODULE'),
+  ('runpy', '/usr/lib/python3.12/runpy.py', 'PYMODULE'),
+  ('secrets', '/usr/lib/python3.12/secrets.py', 'PYMODULE'),
+  ('selectors', '/usr/lib/python3.12/selectors.py', 'PYMODULE'),
+  ('shlex', '/usr/lib/python3.12/shlex.py', 'PYMODULE'),
+  ('shutil', '/usr/lib/python3.12/shutil.py', 'PYMODULE'),
+  ('signal', '/usr/lib/python3.12/signal.py', 'PYMODULE'),
+  ('six',
+   '/home/darkmatter/Project/InfoGain '
+   'calculator/.venv/lib/python3.12/site-packages/six.py',
+   'PYMODULE'),
+  ('socket', '/usr/lib/python3.12/socket.py', 'PYMODULE'),
+  ('socketserver', '/usr/lib/python3.12/socketserver.py', 'PYMODULE'),
+  ('sqlite3', '/usr/lib/python3.12/sqlite3/__init__.py', 'PYMODULE'),
+  ('sqlite3.__main__', '/usr/lib/python3.12/sqlite3/__main__.py', 'PYMODULE'),
+  ('sqlite3.dbapi2', '/usr/lib/python3.12/sqlite3/dbapi2.py', 'PYMODULE'),
+  ('sqlite3.dump', '/usr/lib/python3.12/sqlite3/dump.py', 'PYMODULE'),
+  ('ssl', '/usr/lib/python3.12/ssl.py', 'PYMODULE'),
+  ('statistics', '/usr/lib/python3.12/statistics.py', 'PYMODULE'),
+  ('string', '/usr/lib/python3.12/string.py', 'PYMODULE'),
+  ('stringprep', '/usr/lib/python3.12/stringprep.py', 'PYMODULE'),
+  ('subprocess', '/usr/lib/python3.12/subprocess.py', 'PYMODULE'),
+  ('sysconfig', '/usr/lib/python3.12/sysconfig.py', 'PYMODULE'),
+  ('tarfile', '/usr/lib/python3.12/tarfile.py', 'PYMODULE'),
+  ('tempfile', '/usr/lib/python3.12/tempfile.py', 'PYMODULE'),
+  ('textwrap', '/usr/lib/python3.12/textwrap.py', 'PYMODULE'),
+  ('threading', '/usr/lib/python3.12/threading.py', 'PYMODULE'),
+  ('tkinter', '/usr/lib/python3.12/tkinter/__init__.py', 'PYMODULE'),
+  ('tkinter.commondialog',
+   '/usr/lib/python3.12/tkinter/commondialog.py',
+   'PYMODULE'),
+  ('tkinter.constants', '/usr/lib/python3.12/tkinter/constants.py', 'PYMODULE'),
+  ('tkinter.dialog', '/usr/lib/python3.12/tkinter/dialog.py', 'PYMODULE'),
+  ('tkinter.filedialog',
+   '/usr/lib/python3.12/tkinter/filedialog.py',
+   'PYMODULE'),
+  ('tkinter.font', '/usr/lib/python3.12/tkinter/font.py', 'PYMODULE'),
+  ('tkinter.messagebox',
+   '/usr/lib/python3.12/tkinter/messagebox.py',
+   'PYMODULE'),
+  ('tkinter.simpledialog',
+   '/usr/lib/python3.12/tkinter/simpledialog.py',
+   'PYMODULE'),
+  ('tkinter.ttk', '/usr/lib/python3.12/tkinter/ttk.py', 'PYMODULE'),
+  ('token', '/usr/lib/python3.12/token.py', 'PYMODULE'),
+  ('tokenize', '/usr/lib/python3.12/tokenize.py', 'PYMODULE'),
+  ('tracemalloc', '/usr/lib/python3.12/tracemalloc.py', 'PYMODULE'),
+  ('tty', '/usr/lib/python3.12/tty.py', 'PYMODULE'),
+  ('typing', '/usr/lib/python3.12/typing.py', 'PYMODULE'),
+  ('unittest', '/usr/lib/python3.12/unittest/__init__.py', 'PYMODULE'),
+  ('unittest._log', '/usr/lib/python3.12/unittest/_log.py', 'PYMODULE'),
+  ('unittest.async_case',
+   '/usr/lib/python3.12/unittest/async_case.py',
+   'PYMODULE'),
+  ('unittest.case', '/usr/lib/python3.12/unittest/case.py', 'PYMODULE'),
+  ('unittest.loader', '/usr/lib/python3.12/unittest/loader.py', 'PYMODULE'),
+  ('unittest.main', '/usr/lib/python3.12/unittest/main.py', 'PYMODULE'),
+  ('unittest.result', '/usr/lib/python3.12/unittest/result.py', 'PYMODULE'),
+  ('unittest.runner', '/usr/lib/python3.12/unittest/runner.py', 'PYMODULE'),
+  ('unittest.signals', '/usr/lib/python3.12/unittest/signals.py', 'PYMODULE'),
+  ('unittest.suite', '/usr/lib/python3.12/unittest/suite.py', 'PYMODULE'),
+  ('unittest.util', '/usr/lib/python3.12/unittest/util.py', 'PYMODULE'),
+  ('urllib', '/usr/lib/python3.12/urllib/__init__.py', 'PYMODULE'),
+  ('urllib.error', '/usr/lib/python3.12/urllib/error.py', 'PYMODULE'),
+  ('urllib.parse', '/usr/lib/python3.12/urllib/parse.py', 'PYMODULE'),
+  ('urllib.request', '/usr/lib/python3.12/urllib/request.py', 'PYMODULE'),
+  ('urllib.response', '/usr/lib/python3.12/urllib/response.py', 'PYMODULE'),
+  ('uuid', '/usr/lib/python3.12/uuid.py', 'PYMODULE'),
+  ('webbrowser', '/usr/lib/python3.12/webbrowser.py', 'PYMODULE'),
+  ('xml', '/usr/lib/python3.12/xml/__init__.py', 'PYMODULE'),
+  ('xml.dom', '/usr/lib/python3.12/xml/dom/__init__.py', 'PYMODULE'),
+  ('xml.dom.NodeFilter',
+   '/usr/lib/python3.12/xml/dom/NodeFilter.py',
+   'PYMODULE'),
+  ('xml.dom.domreg', '/usr/lib/python3.12/xml/dom/domreg.py', 'PYMODULE'),
+  ('xml.dom.expatbuilder',
+   '/usr/lib/python3.12/xml/dom/expatbuilder.py',
+   'PYMODULE'),
+  ('xml.dom.minicompat',
+   '/usr/lib/python3.12/xml/dom/minicompat.py',
+   'PYMODULE'),
+  ('xml.dom.minidom', '/usr/lib/python3.12/xml/dom/minidom.py', 'PYMODULE'),
+  ('xml.dom.pulldom', '/usr/lib/python3.12/xml/dom/pulldom.py', 'PYMODULE'),
+  ('xml.dom.xmlbuilder',
+   '/usr/lib/python3.12/xml/dom/xmlbuilder.py',
+   'PYMODULE'),
+  ('xml.etree', '/usr/lib/python3.12/xml/etree/__init__.py', 'PYMODULE'),
+  ('xml.etree.ElementInclude',
+   '/usr/lib/python3.12/xml/etree/ElementInclude.py',
+   'PYMODULE'),
+  ('xml.etree.ElementPath',
+   '/usr/lib/python3.12/xml/etree/ElementPath.py',
+   'PYMODULE'),
+  ('xml.etree.ElementTree',
+   '/usr/lib/python3.12/xml/etree/ElementTree.py',
+   'PYMODULE'),
+  ('xml.etree.cElementTree',
+   '/usr/lib/python3.12/xml/etree/cElementTree.py',
+   'PYMODULE'),
+  ('xml.parsers', '/usr/lib/python3.12/xml/parsers/__init__.py', 'PYMODULE'),
+  ('xml.parsers.expat', '/usr/lib/python3.12/xml/parsers/expat.py', 'PYMODULE'),
+  ('xml.sax', '/usr/lib/python3.12/xml/sax/__init__.py', 'PYMODULE'),
+  ('xml.sax._exceptions',
+   '/usr/lib/python3.12/xml/sax/_exceptions.py',
+   'PYMODULE'),
+  ('xml.sax.expatreader',
+   '/usr/lib/python3.12/xml/sax/expatreader.py',
+   'PYMODULE'),
+  ('xml.sax.handler', '/usr/lib/python3.12/xml/sax/handler.py', 'PYMODULE'),
+  ('xml.sax.saxutils', '/usr/lib/python3.12/xml/sax/saxutils.py', 'PYMODULE'),
+  ('xml.sax.xmlreader', '/usr/lib/python3.12/xml/sax/xmlreader.py', 'PYMODULE'),
+  ('xmlrpc', '/usr/lib/python3.12/xmlrpc/__init__.py', 'PYMODULE'),
+  ('xmlrpc.client', '/usr/lib/python3.12/xmlrpc/client.py', 'PYMODULE'),
+  ('zipfile', '/usr/lib/python3.12/zipfile/__init__.py', 'PYMODULE'),
+  ('zipfile._path',
+   '/usr/lib/python3.12/zipfile/_path/__init__.py',
+   'PYMODULE'),
+  ('zipfile._path.glob',
+   '/usr/lib/python3.12/zipfile/_path/glob.py',
+   'PYMODULE'),
+  ('zipimport', '/usr/lib/python3.12/zipimport.py', 'PYMODULE'),
+  ('zoneinfo', '/usr/lib/python3.12/zoneinfo/__init__.py', 'PYMODULE'),
+  ('zoneinfo._common', '/usr/lib/python3.12/zoneinfo/_common.py', 'PYMODULE'),
+  ('zoneinfo._tzpath', '/usr/lib/python3.12/zoneinfo/_tzpath.py', 'PYMODULE'),
+  ('zoneinfo._zoneinfo',
+   '/usr/lib/python3.12/zoneinfo/_zoneinfo.py',
+   'PYMODULE')])
